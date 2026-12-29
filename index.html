@@ -2,8 +2,11 @@
 <html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8" />
+    <!-- Only the sources listed here may load; everything else (including inline scripts) is blocked. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Abhinav Anand — Senior Software & AI Systems Engineer. Building and scaling enterprise AI platforms across healthcare, finance, and consulting." />
+    <meta name="description" content="Abhinav Anand, Lead Software Engineer (GenAI). Building production AI agents, agent execution infrastructure and distributed backend systems across healthcare, financial services and life sciences." />
     <meta name="author" content="Abhinav Anand" />
     <meta name="theme-color" content="#080c0a" />
 
@@ -13,18 +16,18 @@
     <link rel="apple-touch-icon" href="favicon-180.png" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Abhinav Anand — Senior Software & AI Systems Engineer" />
-    <meta property="og:description" content="Designing cloud-native, agentic AI systems on AWS. RAG, multi-agent workflows, and enterprise-scale ML." />
+    <meta property="og:title" content="Abhinav Anand — Lead Software Engineer, GenAI" />
+    <meta property="og:description" content="Production AI agents, agent execution infrastructure and distributed backend systems in Python, Go and AWS." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="profile.jpg" />
 
-    <title>Abhinav Anand · AI Systems Engineer</title>
+    <title>Abhinav Anand · Lead Software Engineer, GenAI</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -73,7 +76,7 @@
                     <div class="hero-id">
                         <span class="hero-name">Abhinav Anand</span>
                         <span class="hero-divider" aria-hidden="true"></span>
-                        <span class="hero-role-label">Senior Software &amp; AI Systems Engineer</span>
+                        <span class="hero-role-label">Lead Software Engineer · GenAI</span>
                     </div>
                     <h1 class="hero-title">
                         <span class="line">Building intelligent</span>
@@ -85,22 +88,20 @@
                         <span id="roleText" class="role-text"></span><span class="caret">_</span>
                     </p>
                     <p class="hero-lede">
-                        6+ years building cloud-native backend systems, and the AI that
-                        runs on them, across <strong>Cybersecurity</strong>,
-                        <strong>Healthcare</strong>, <strong>Pharmaceutical</strong>,
-                        <strong>Banking</strong> and <strong>Finance</strong>. I design
-                        distributed microservices, APIs, and data platforms on AWS, and
-                        own delivery end to end.
+                        7 years building production AI agents, agent execution infrastructure
+                        and distributed backend systems across <strong>Healthcare</strong>,
+                        <strong>Financial Services</strong> and <strong>Life Sciences</strong>.
+                        I work in Python, Go and AWS, and own delivery end to end.
                     </p>
                     <div class="hero-cta">
                         <a href="#work" class="btn btn-primary">View my work <span class="btn-arrow" aria-hidden="true">→</span></a>
                         <a href="#connect" class="btn btn-ghost">Get in touch</a>
                     </div>
                     <ul class="hero-socials">
-                        <li><a href="https://github.com/Anand-Abhi13" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
-                        <li><a href="https://www.linkedin.com/in/abhinavanand11/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
-                        <li><a href="https://huggingface.co/Abhinav-Anand" target="_blank" rel="noopener" aria-label="Hugging Face"><i class="fa-solid fa-robot"></i></a></li>
-                        <li><a href="https://www.credly.com/users/abhinav-anand.a19ae906" target="_blank" rel="noopener" aria-label="Credly"><i class="fa-solid fa-award"></i></a></li>
+                        <li><a href="https://github.com/Anand-Abhi13" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/abhinavanand11/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="https://huggingface.co/Abhinav-Anand" target="_blank" rel="noopener noreferrer" aria-label="Hugging Face"><i class="fa-solid fa-robot"></i></a></li>
+                        <li><a href="https://www.credly.com/users/abhinav-anand.a19ae906" target="_blank" rel="noopener noreferrer" aria-label="Credly"><i class="fa-solid fa-award"></i></a></li>
                         <li><a href="mailto:aabhinav812@hotmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
                     </ul>
                 </div>
@@ -117,7 +118,7 @@
             </div>
 
             <div class="hero-stats container reveal">
-                <div class="stat"><span class="stat-num" data-target="6" data-suffix="+">0</span><span class="stat-label">Years engineering</span></div>
+                <div class="stat"><span class="stat-num" data-target="7" data-suffix="">0</span><span class="stat-label">Years engineering</span></div>
                 <div class="stat"><span class="stat-num" data-target="150" data-suffix="+">0</span><span class="stat-label">Engineers mentored</span></div>
                 <div class="stat"><span class="stat-num" data-target="4" data-suffix="×">0</span><span class="stat-label">AWS certifications</span></div>
                 <div class="stat stat-pop" tabindex="0" aria-label="Seven industries delivered in: pharmaceutical, healthcare, finance, banking, cybersecurity, consultancy, electric vehicles">
@@ -139,34 +140,32 @@
                     <div class="about-lede reveal">
                         <h2 class="section-title">I design AI systems that <span class="gradient-text">hold up in production.</span></h2>
                         <p>
-                            I'm a Senior Software &amp; AI Systems Engineer who owns delivery end to end,
-                            from data engineering and backend microservices to agentic AI orchestration.
-                            I've shipped business-critical platforms across AI-driven claim denials management,
-                            credit-risk assessment, enterprise AI assistants with intelligent model routing,
-                            and automated compliance reporting.
+                            I'm a Lead Software Engineer working on the parts of AI systems that decide
+                            whether they can be trusted: multi-agent orchestration, tool execution,
+                            checkpointing, failure recovery, evaluation and observability. Today I build
+                            evidence-grounded safety Q&amp;A for pharmacovigilance teams.
                         </p>
                         <p>
-                            My focus is measurable impact: cutting inference cost without sacrificing quality,
-                            automating manual reporting, and building architecture that meets enterprise
-                            compliance and reliability standards. I also enjoy teaching, and recently mentored
-                            150+ engineers on LLM fine-tuning.
+                            Behind the agents sits production backend work in Python, Go, FastAPI, gRPC,
+                            GraphQL, PostgreSQL and AWS. I care about technical design and performance,
+                            and I enjoy teaching: I've mentored 150+ engineers on LLM fine-tuning.
                         </p>
                     </div>
                     <ul class="about-pillars reveal">
                         <li class="pillar glass-card">
                             <i class="fa-solid fa-diagram-project"></i>
-                            <h3>Agentic &amp; RAG systems</h3>
-                            <p>Multi-agent workflows, task decomposition, retrieval pipelines, and model routing in production.</p>
+                            <h3>Agent execution infrastructure</h3>
+                            <p>LangGraph orchestration with checkpoints, retries, fallback models, and tracing for every model and tool call.</p>
                         </li>
                         <li class="pillar glass-card">
-                            <i class="fa-solid fa-cloud"></i>
-                            <h3>Cloud-native on AWS</h3>
-                            <p>Distributed, GitOps-delivered services across EKS, SageMaker, Lambda, and Terraform.</p>
+                            <i class="fa-solid fa-server"></i>
+                            <h3>Distributed backends on AWS</h3>
+                            <p>Python and Go services with gRPC and GraphQL contracts, delivered through GitOps on EKS and Terraform.</p>
                         </li>
                         <li class="pillar glass-card">
                             <i class="fa-solid fa-shield-halved"></i>
-                            <h3>Compliance-grade delivery</h3>
-                            <p>HIPAA, Basel III, GDPR, SOX — reliable systems for healthcare, finance &amp; GRC.</p>
+                            <h3>Evaluation &amp; compliance</h3>
+                            <p>Expert-reviewed test sets, groundedness scoring, and regression checks for domains under HIPAA, Basel III, GDPR, and SOX.</p>
                         </li>
                     </ul>
                 </div>
@@ -185,22 +184,63 @@
                         <div class="tl-card glass-card">
                             <div class="tl-head">
                                 <div class="tl-id">
+                                    <span class="tl-logo"><span class="tl-logo-text" aria-hidden="true">EPAM</span></span>
+                                    <div>
+                                        <h3 class="tl-role">Lead Software Engineer · GenAI</h3>
+                                        <p class="tl-org">EPAM Systems (Client: global pharma company) <span class="tl-loc">· Bengaluru, IN</span></p>
+                                    </div>
+                                </div>
+                                <span class="tl-period">Nov 2026 — Present</span>
+                            </div>
+                            <ul class="tl-points">
+                                <li>Build the user-facing answer layer of a global pharma company's agentic AI platform for pharmacovigilance, using Python and Anthropic Claude on AWS Bedrock. <strong>Adverse-event Q&amp;A</strong> links every claim to a source document, page and quote, with grounding checks that flag unsupported claims, reaching 96% citation accuracy.</li>
+                                <li>Work with the team on the <strong>cross-source pipeline</strong> that combines 10 regulatory document types, including CTD, DSUR, PBRER, RMP, SmPC and USPI, into one evidence base. It reconciles terminology and surfaces conflicting statements between documents, covering 12 compounds so far.</li>
+                                <li>Build LLM workflows that derive <strong>identified and potential risks</strong> with evidence traceable to the source passage, feeding compound safety profiles and cross-compound comparisons.</li>
+                                <li>Define the <strong>evaluation methodology</strong>, acceptance criteria and test sets with safety stakeholders, using 300+ expert-reviewed questions. Helped the team improve groundedness from 78% to 94%.</li>
+                            </ul>
+                            <div class="tl-stack">
+                                <span>Python</span><span>Claude</span><span>AWS Bedrock</span><span>Vector search</span><span>LLM evaluation</span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="tl-item reveal">
+                        <span class="tl-node"></span>
+                        <div class="tl-card glass-card">
+                            <div class="tl-head">
+                                <div class="tl-id">
                                     <span class="tl-logo"><img src="assets/logos/calfus.png" alt="Calfus logo" loading="lazy" /></span>
                                     <div>
                                         <h3 class="tl-role">Senior Software Development Engineer · R&amp;D / Applied AI</h3>
                                         <p class="tl-org">Calfus <span class="tl-loc">· Bengaluru, IN</span></p>
                                     </div>
                                 </div>
-                                <span class="tl-period">Feb 2026 — Present</span>
+                                <span class="tl-period">Feb 2026 — Nov 2026</span>
                             </div>
+                            <h4 class="tl-sub">Multi-agent healthcare platform</h4>
                             <ul class="tl-points">
-                                <li>Built a patient and insurance <strong>denials management platform</strong> for US healthcare, combining a Medical Coding agent (ICD-10, CPT), a Denial Triage agent that parses ERA 835 remittance files, and an Appeal Draft agent to automate the denial-to-appeal workflow end to end.</li>
-                                <li>Developed an internal <strong>enterprise ChatGPT</strong> with an intelligent model router that scores query complexity to pick the optimal LLM and decide when to use RAG, lowering inference cost while keeping answer quality high.</li>
-                                <li>Building <strong>AI-assisted compliance reporting</strong> for a hedge-fund platform, owning the full stack with Python, SageMaker, Redis, MongoDB, PostgreSQL, S3, and Keycloak on a GitOps pipeline (Docker, ECR, ArgoCD, EKS, Terraform, Route 53).</li>
-                                <li>Ran a company-wide <strong>hackathon on LLM fine-tuning</strong>, mentoring 150+ engineers on LoRA/QLoRA with Unsloth on SageMaker Studio.</li>
+                                <li>Built a LangGraph-based <strong>denials management platform</strong> for US healthcare clients: a medical coding agent (ICD-10, CPT), a triage agent that parses ERA 835 remittance files, and an appeal drafting agent, automating denial to appeal for 6,000 claims a month.</li>
+                                <li>Made multi-step runs recoverable with <strong>checkpoints, retries and fallback models</strong>, raising task completion from 82% to 95%.</li>
+                                <li>Packaged shared tools, prompts and state handling as versioned components in an <strong>internal agent library</strong>, so other engineers could assemble new agents through configuration.</li>
+                                <li>Instrumented agent runs with <strong>Langfuse</strong>, and ran a 650-case labelled evaluation set on every prompt, model or tool change to catch regressions before release.</li>
+                                <li>Added a <strong>Neo4j</strong> knowledge graph of historical appeal outcomes, used to predict which appeals are likely to succeed.</li>
+                            </ul>
+                            <h4 class="tl-sub">Enterprise AI assistant &amp; Go retrieval infrastructure</h4>
+                            <ul class="tl-points">
+                                <li>Built an enterprise AI assistant with a <strong>model router</strong> that selects the LLM and decides when to invoke RAG, cutting inference cost per query by 35% while maintaining answer quality.</li>
+                                <li>Rebuilt its RAG ingestion and retrieval path in <strong>Go</strong> (pgvector on PostgreSQL, concurrent loading, hybrid search) for about 2,000 users across 3 AWS availability zones, cutting P99 latency from 1,100 ms to 650 ms at 200 concurrent requests.</li>
+                                <li>Benchmarked Go against Python for file ingestion: 10,000 files in 37 minutes versus 48.</li>
+                                <li>Designed the <strong>API contracts</strong>: gRPC between the Go retrieval service and the Python backend, and a GraphQL schema giving the frontend conversations, citations and agent status in one query.</li>
+                            </ul>
+                            <h4 class="tl-sub">Platform engineering &amp; internal initiatives</h4>
+                            <ul class="tl-points">
+                                <li>Built <strong>AI-assisted compliance reporting</strong> for a hedge fund management platform, owning the full stack with Python, SageMaker, Redis, MongoDB, PostgreSQL, S3 and Keycloak.</li>
+                                <li>Owned the platform's <strong>GitOps delivery pipeline</strong>: Docker, ECR, ArgoCD, EKS, Terraform, NGINX ingress and Route 53.</li>
+                                <li>Expanded pytest coverage and led <strong>root-cause analysis</strong> of production incidents, adding alerts and regression tests for each fix.</li>
+                                <li>Mentored <strong>150+ engineers</strong> on LoRA/QLoRA with Unsloth in a company-wide SageMaker hackathon, and delivered a task-based intern onboarding platform.</li>
                             </ul>
                             <div class="tl-stack">
-                                <span>Python</span><span>SageMaker</span><span>EKS</span><span>ArgoCD</span><span>Terraform</span><span>LoRA/QLoRA</span>
+                                <span>LangGraph</span><span>Python</span><span>Go</span><span>gRPC</span><span>GraphQL</span><span>pgvector</span><span>Neo4j</span><span>Langfuse</span><span>EKS</span><span>Terraform</span>
                             </div>
                         </div>
                     </li>
@@ -219,13 +259,14 @@
                                 <span class="tl-period">May 2022 — Jan 2026</span>
                             </div>
                             <ul class="tl-points">
-                                <li>Built a <strong>predictive risk-analytics</strong> solution (Python, SQL, supervised ML on SageMaker, EC2, S3, RDS) that forecasts vulnerability closure timelines to surface unmanaged findings early. Led a team of three across system design and modeling.</li>
-                                <li>Architected an enterprise-grade <strong>RAG assistant</strong> using OpenAI and Anthropic Claude APIs, LangChain, LlamaIndex, and vector databases (FAISS, OpenSearch) for secure, compliant employee Q&amp;A.</li>
-                                <li>Built a <strong>credit-risk early-warning system</strong> with Pandas feature pipelines, MLflow drift monitoring, and FastAPI services orchestrated via Step Functions and Lambda.</li>
-                                <li>Created an AI <strong>deck-generation tool</strong> using agents with task decomposition and validation that cut manual reporting effort by roughly 80%, freeing up an estimated 2,000 analyst-hours a month.</li>
+                                <li>Cut manual reporting effort by 80%, saving 2,000+ hours a month, with an <strong>AI agent</strong> that breaks each request into tasks, validates the output and generates presentations in custom templates and formats.</li>
+                                <li>Architected and deployed an enterprise <strong>RAG assistant</strong> using OpenAI and Anthropic Claude APIs, LangChain, LlamaIndex and vector databases (FAISS, OpenSearch) on AWS, giving 5,000+ employees secure, compliant answers from internal documentation.</li>
+                                <li>Led a team of three engineers on a <strong>predictive risk analytics</strong> solution (Python, SQL, supervised ML on SageMaker, EC2, S3, RDS) that forecasts vulnerability closure timelines to identify unmanaged findings early.</li>
+                                <li>Built a <strong>credit risk early-warning system</strong> with Pandas feature pipelines and MLflow drift monitoring, serving signals through FastAPI, Step Functions and Lambda.</li>
+                                <li>Worked with product partners to define the problem and scope before build, and guided engineers through <strong>design proposals and code review</strong>.</li>
                             </ul>
                             <div class="tl-stack">
-                                <span>Claude API</span><span>LangChain</span><span>FAISS</span><span>MLflow</span><span>FastAPI</span><span>Step Functions</span>
+                                <span>Claude API</span><span>LangChain</span><span>LlamaIndex</span><span>OpenSearch</span><span>SageMaker</span><span>MLflow</span><span>FastAPI</span><span>Step Functions</span>
                             </div>
                         </div>
                     </li>
@@ -244,8 +285,8 @@
                                 <span class="tl-period">Feb 2020 — May 2022</span>
                             </div>
                             <ul class="tl-points">
-                                <li>Developed a Python microservices platform on AWS (FastAPI, Kafka, PostgreSQL, Docker, Kubernetes) for <strong>sales-call planning</strong>, with real-time processing, secure APIs, and high-availability incentive-compensation calculations.</li>
-                                <li>Applied classical <strong>NLP</strong> (spaCy, NLTK) for call-note analysis, physician segmentation, and territory insights.</li>
+                                <li>Developed a Python microservices platform on AWS (FastAPI, Kafka, PostgreSQL, Docker, Kubernetes) for <strong>sales call planning</strong>, with real-time processing, secure APIs, and high-availability incentive compensation calculations.</li>
+                                <li>Applied classical <strong>NLP</strong> (spaCy, NLTK) to call note analysis, physician segmentation, and territory insights.</li>
                             </ul>
                             <div class="tl-stack">
                                 <span>FastAPI</span><span>Kafka</span><span>Kubernetes</span><span>spaCy</span><span>NLTK</span>
@@ -263,39 +304,57 @@
                 <h2 class="section-title reveal">Selected work.</h2>
                 <div class="work-grid">
                     <article class="work-card glass-card reveal">
+                        <div class="work-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                        <h3>Evidence-Grounded Safety Q&amp;A</h3>
+                        <p>Pharmacovigilance answers that link every claim to a source document, page and quote, with checks that flag unsupported claims. 96% citation accuracy.</p>
+                        <div class="work-tags"><span>Claude on Bedrock</span><span>Grounding</span><span>Pharma</span></div>
+                    </article>
+                    <article class="work-card glass-card reveal">
                         <div class="work-icon"><i class="fa-solid fa-file-medical"></i></div>
                         <h3>Denials Management Platform</h3>
-                        <p>Three cooperating agents covering medical coding (ICD-10/CPT), ERA 835 denial triage, and appeal drafting, automating the healthcare denial-to-appeal lifecycle.</p>
-                        <div class="work-tags"><span>Multi-agent</span><span>Healthcare RCM</span><span>Python</span></div>
+                        <p>LangGraph agents for medical coding, ERA 835 denial triage and appeal drafting, handling 6,000 claims a month with recoverable multi-step runs.</p>
+                        <div class="work-tags"><span>LangGraph</span><span>Multi-agent</span><span>Healthcare RCM</span></div>
+                    </article>
+                    <article class="work-card glass-card reveal">
+                        <div class="work-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                        <h3>Go Retrieval Service</h3>
+                        <p>A RAG ingestion and retrieval path rebuilt in Go on pgvector, with hybrid search. P99 latency fell from 1,100 ms to 650 ms at 200 concurrent requests.</p>
+                        <div class="work-tags"><span>Go</span><span>pgvector</span><span>gRPC</span></div>
                     </article>
                     <article class="work-card glass-card reveal">
                         <div class="work-icon"><i class="fa-solid fa-route"></i></div>
                         <h3>Intelligent Model Router</h3>
-                        <p>Enterprise ChatGPT that scores query complexity to route each request to the optimal LLM and decide when RAG is needed, keeping inference cost down without losing quality.</p>
+                        <p>Selects the LLM for each request by query complexity and decides when RAG is needed, cutting inference cost per query by 35%.</p>
                         <div class="work-tags"><span>LLM routing</span><span>RAG</span><span>Cost-aware</span></div>
                     </article>
                     <article class="work-card glass-card reveal">
                         <div class="work-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
                         <h3>Enterprise RAG Assistant</h3>
-                        <p>Secure, compliant employee Q&amp;A over internal docs, built on Claude and OpenAI with LangChain, LlamaIndex, and FAISS / OpenSearch on AWS.</p>
+                        <p>Secure, compliant answers from internal documentation for 5,000+ employees, built on Claude and OpenAI with LangChain, LlamaIndex, and FAISS / OpenSearch.</p>
                         <div class="work-tags"><span>RAG</span><span>Claude API</span><span>Vector DB</span></div>
-                    </article>
-                    <article class="work-card glass-card reveal">
-                        <div class="work-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
-                        <h3>Credit-Risk Early Warning</h3>
-                        <p>Feature pipelines with MLflow drift monitoring that deliver risk signals via FastAPI, orchestrated with Step Functions and Lambda.</p>
-                        <div class="work-tags"><span>ML</span><span>MLflow</span><span>FastAPI</span></div>
                     </article>
                     <article class="work-card glass-card reveal">
                         <div class="work-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
                         <h3>AI Report &amp; Deck Generator</h3>
-                        <p>Agents with task decomposition and validation build templated decks automatically, cutting manual effort by roughly 80% (an estimated 2,000 analyst-hours a month).</p>
-                        <div class="work-tags"><span>Agents</span><span>Automation</span><span>~2,000 hrs/mo</span></div>
+                        <p>An agent that breaks each request into tasks, validates the output and builds templated decks, cutting manual reporting effort by 80%.</p>
+                        <div class="work-tags"><span>Agents</span><span>Automation</span><span>2,000+ hrs/mo</span></div>
+                    </article>
+                    <article class="work-card glass-card reveal">
+                        <div class="work-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Predictive Risk Analytics</h3>
+                        <p>Supervised models that forecast vulnerability closure timelines, so unmanaged findings surface early and remediation gets prioritized.</p>
+                        <div class="work-tags"><span>ML</span><span>SageMaker</span><span>Cybersecurity</span></div>
+                    </article>
+                    <article class="work-card glass-card reveal">
+                        <div class="work-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3>Credit Risk Early Warning</h3>
+                        <p>Feature pipelines with MLflow drift monitoring that deliver risk signals via FastAPI, orchestrated with Step Functions and Lambda.</p>
+                        <div class="work-tags"><span>ML</span><span>MLflow</span><span>FastAPI</span></div>
                     </article>
                     <article class="work-card glass-card reveal">
                         <div class="work-icon"><i class="fa-solid fa-graduation-cap"></i></div>
                         <h3>Fine-Tuning Hackathon</h3>
-                        <p>Designed and led a company-wide program teaching 150+ engineers LoRA/QLoRA fine-tuning with Unsloth on SageMaker Studio.</p>
+                        <p>A company-wide program mentoring 150+ engineers on LoRA/QLoRA fine-tuning with Unsloth on SageMaker.</p>
                         <div class="work-tags"><span>LoRA/QLoRA</span><span>Unsloth</span><span>Mentorship</span></div>
                     </article>
                 </div>
@@ -309,33 +368,45 @@
                 <h2 class="section-title reveal">The stack I build with.</h2>
                 <div class="skills-grid">
                     <div class="skill-group glass-card reveal">
-                        <h3><i class="fa-solid fa-robot"></i> LLMs, GenAI &amp; Agents</h3>
+                        <h3><i class="fa-solid fa-robot"></i> LLMs &amp; AI Agents</h3>
                         <div class="chips">
-                            <span>OpenAI</span><span>Anthropic Claude</span><span>LangChain</span><span>LangGraph</span><span>CrewAI</span><span>RAG</span><span>Fine-tuning (LoRA/QLoRA)</span><span>Prompt engineering</span><span>FAISS</span><span>Pinecone</span><span>OpenSearch</span>
+                            <span>LangGraph</span><span>LangChain</span><span>LlamaIndex</span><span>CrewAI</span><span>Multi-agent workflows</span><span>Model routing</span><span>OpenAI</span><span>Anthropic Claude</span><span>Prompt engineering</span><span>Fine-tuning (LoRA/QLoRA)</span><span>Tool calling</span><span>Context management</span><span>Failure recovery</span><span>Model Context Protocol (MCP)</span>
+                        </div>
+                    </div>
+                    <div class="skill-group glass-card reveal">
+                        <h3><i class="fa-solid fa-magnifying-glass"></i> Retrieval &amp; Evaluation</h3>
+                        <div class="chips">
+                            <span>RAG (hybrid, contextual)</span><span>pgvector</span><span>FAISS</span><span>Pinecone</span><span>OpenSearch</span><span>Concurrent ingestion</span><span>P95/P99 benchmarking</span><span>LLM evaluation datasets</span><span>Groundedness scoring</span><span>Regression testing</span><span>Langfuse</span>
+                        </div>
+                    </div>
+                    <div class="skill-group glass-card reveal">
+                        <h3><i class="fa-solid fa-code"></i> Languages &amp; Frontend</h3>
+                        <div class="chips">
+                            <span>Python</span><span>Go</span><span>SQL</span><span>Bash/Shell</span><span>R</span><span>HTML</span><span>CSS</span><span>React</span><span>Next.js</span><span>Angular</span><span>JavaScript/TypeScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-group glass-card reveal">
+                        <h3><i class="fa-solid fa-gears"></i> Backend &amp; APIs</h3>
+                        <div class="chips">
+                            <span>FastAPI</span><span>REST</span><span>gRPC</span><span>GraphQL</span><span>Microservices</span><span>Kafka</span><span>Pandas</span><span>PySpark</span><span>Background jobs</span><span>pytest</span>
+                        </div>
+                    </div>
+                    <div class="skill-group glass-card reveal">
+                        <h3><i class="fa-solid fa-database"></i> Databases &amp; Storage</h3>
+                        <div class="chips">
+                            <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Neo4j (Cypher)</span>
+                        </div>
+                    </div>
+                    <div class="skill-group glass-card reveal">
+                        <h3><i class="fa-solid fa-server"></i> Cloud &amp; DevOps</h3>
+                        <div class="chips">
+                            <span>AWS</span><span>EC2</span><span>Lambda</span><span>EKS</span><span>S3</span><span>RDS</span><span>SageMaker</span><span>Bedrock</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>ArgoCD</span><span>GitHub Actions</span><span>GitLab CI/CD</span>
                         </div>
                     </div>
                     <div class="skill-group glass-card reveal">
                         <h3><i class="fa-solid fa-brain"></i> Machine Learning</h3>
                         <div class="chips">
                             <span>Supervised / Unsupervised</span><span>Feature engineering</span><span>Model deployment</span><span>MLflow</span><span>SHAP</span>
-                        </div>
-                    </div>
-                    <div class="skill-group glass-card reveal">
-                        <h3><i class="fa-solid fa-code"></i> Languages &amp; Backend</h3>
-                        <div class="chips">
-                            <span>Python</span><span>SQL</span><span>Bash</span><span>FastAPI</span><span>REST</span><span>gRPC</span><span>Microservices</span><span>Kafka</span><span>Pandas</span><span>PySpark</span>
-                        </div>
-                    </div>
-                    <div class="skill-group glass-card reveal">
-                        <h3><i class="fa-solid fa-database"></i> Data &amp; Storage</h3>
-                        <div class="chips">
-                            <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span>
-                        </div>
-                    </div>
-                    <div class="skill-group glass-card reveal">
-                        <h3><i class="fa-solid fa-server"></i> Cloud &amp; DevOps</h3>
-                        <div class="chips">
-                            <span>AWS</span><span>EKS</span><span>SageMaker</span><span>Bedrock</span><span>Lambda</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>ArgoCD</span><span>GitHub Actions</span>
                         </div>
                     </div>
                     <div class="skill-group glass-card reveal">
@@ -365,7 +436,7 @@
                             <li class="cert glass-card"><i class="fa-solid fa-chart-pie"></i><div><strong>Qlik Sense Data Architect</strong><span>Qlik · Feb 2021</span></div></li>
                             <li class="cert glass-card highlight"><i class="fa-solid fa-trophy"></i><div><strong>Individual Key Contributor Award · Q4 2024</strong><span>Cybersecurity &amp; Tech Controls — JP Morgan Chase</span></div></li>
                         </ul>
-                        <a href="https://www.credly.com/users/abhinav-anand.a19ae906" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="fa-solid fa-award"></i> Verify on Credly</a>
+                        <a href="https://www.credly.com/users/abhinav-anand.a19ae906" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><i class="fa-solid fa-award"></i> Verify on Credly</a>
                     </div>
 
                     <div class="cred-col reveal">
@@ -379,11 +450,6 @@
                             <li class="edu glass-card">
                                 <span class="edu-year">2014 — 2016</span>
                                 <strong>Class XII · CBSE</strong>
-                                <span>Chinmaya Vidyalaya, Bokaro Steel City</span>
-                            </li>
-                            <li class="edu glass-card">
-                                <span class="edu-year">2014</span>
-                                <strong>Class X · CBSE</strong>
                                 <span>Chinmaya Vidyalaya, Bokaro Steel City</span>
                             </li>
                         </ul>
@@ -401,12 +467,12 @@
                     <p class="connect-lede">I'm open to ambitious AI-systems work. The fastest way to reach me is email or LinkedIn.</p>
                     <div class="connect-actions">
                         <a href="mailto:aabhinav812@hotmail.com" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> aabhinav812@hotmail.com</a>
-                        <a href="https://www.linkedin.com/in/abhinavanand11/" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                        <a href="https://www.linkedin.com/in/abhinavanand11/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
                     </div>
                     <div class="connect-links">
-                        <a href="https://github.com/Anand-Abhi13" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
-                        <a href="https://huggingface.co/Abhinav-Anand" target="_blank" rel="noopener"><i class="fa-solid fa-robot"></i> Hugging Face</a>
-                        <a href="https://www.credly.com/users/abhinav-anand.a19ae906" target="_blank" rel="noopener"><i class="fa-solid fa-award"></i> Credly</a>
+                        <a href="https://github.com/Anand-Abhi13" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="https://huggingface.co/Abhinav-Anand" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-robot"></i> Hugging Face</a>
+                        <a href="https://www.credly.com/users/abhinav-anand.a19ae906" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-award"></i> Credly</a>
                         <span><i class="fa-solid fa-location-dot"></i> Bengaluru, India</span>
                     </div>
                 </div>

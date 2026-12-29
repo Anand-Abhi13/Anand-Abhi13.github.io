@@ -354,6 +354,8 @@ ul, ol { list-style: none; }
     background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow); overflow: hidden;
 }
 .tl-logo img { width: 30px; height: 30px; object-fit: contain; }
+.tl-logo-text { font-family: var(--font-display); font-size: .7rem; font-weight: 700; color: #1a1a1a; }
+.tl-sub { font-family: var(--font-display); font-size: .92rem; font-weight: 600; color: var(--accent); margin: 20px 0 10px; }
 .tl-role { font-family: var(--font-display); font-size: clamp(1.05rem, 2vw, 1.25rem); font-weight: 600; line-height: 1.3; }
 .tl-org { color: var(--text-soft); font-size: .92rem; margin-top: 4px; }
 .tl-org i { color: var(--accent); margin-right: 6px; }

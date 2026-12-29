@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Personal documents (the resume PDF contains a phone number)
+*.pdf
+*.docx
+
+# Local files
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

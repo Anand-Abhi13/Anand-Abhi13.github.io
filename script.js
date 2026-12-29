@@ -16,7 +16,7 @@
     const themeToggle = $("#themeToggle");
     const setIcon = () => {
         const dark = root.getAttribute("data-theme") === "dark";
-        themeToggle.innerHTML = dark ? '<i class="fa-solid fa-moon"></i>' : '<i class="fa-solid fa-sun"></i>';
+        $("i", themeToggle).className = dark ? "fa-solid fa-moon" : "fa-solid fa-sun";
     };
     try {
         const saved = localStorage.getItem("aa-theme");
@@ -114,10 +114,10 @@
     const roleEl = $("#roleText");
     if (roleEl) {
         const roles = [
-            "Agentic AI architect",
-            "RAG & LLM systems engineer",
-            "Cloud-native builder on AWS",
-            "MLOps & model deployment",
+            "Production AI agents",
+            "Agent execution infrastructure",
+            "Backend systems in Python & Go",
+            "LLM evaluation & observability",
             "Mentor to 150+ engineers",
         ];
         if (prefersReduced) {
