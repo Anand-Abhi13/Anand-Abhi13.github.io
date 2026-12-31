@@ -219,7 +219,7 @@ ul, ol { list-style: none; }
 }
 
 /* ---------- Hero ---------- */
-.hero { padding-top: clamp(30px, 6vh, 70px); padding-bottom: 40px; min-height: calc(100vh - 70px); display: flex; flex-direction: column; justify-content: center; }
+.hero { --title-size: clamp(2.4rem, 6vw, 4.3rem); padding-top: clamp(30px, 6vh, 70px); padding-bottom: 40px; min-height: calc(100vh - 70px); display: flex; flex-direction: column; justify-content: center; }
 .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(30px, 5vw, 70px); align-items: center; }
 
 .eyebrow {
@@ -240,7 +240,7 @@ ul, ol { list-style: none; }
 .hero-role-label { font-family: var(--font-mono); font-size: .82rem; letter-spacing: .3px; color: var(--text-soft); }
 .hero-title {
     font-family: var(--font-display); font-weight: 800;
-    font-size: clamp(2.4rem, 6vw, 4.3rem); line-height: 1.04; letter-spacing: -1.5px;
+    font-size: var(--title-size); line-height: 1.04; letter-spacing: -1.5px;
 }
 .hero-title .line { display: block; }
 
@@ -265,6 +265,11 @@ ul, ol { list-style: none; }
 
 /* hero portrait */
 .hero-visual { display: grid; place-items: center; }
+/* Desktop: centre the portrait on the headline (five lines at 1.04) rather than on the whole
+   text column. 70px is the name row above the headline; 180px is half the portrait. */
+@media (min-width: 901px) {
+    .hero-visual { align-self: start; margin-top: calc(70px + 2.6 * var(--title-size) - 180px); }
+}
 .portrait-orbit { position: relative; width: min(360px, 78vw); aspect-ratio: 1; display: grid; place-items: center; }
 .orbit-ring { position: absolute; border-radius: 50%; border: 1px solid var(--border); }
 .ring-a { inset: 0; border-style: dashed; border-color: rgba(84,201,138,.24); animation: spin 38s linear infinite; }
